@@ -6,6 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>오태흔의 프로필</title>
     <style>
+        :root {
+            --marginTitle: 20px;
+            --marginSubTitle: 40px;
+        }
         .responsive-img {
             max-width: 100%;
             height: auto;
@@ -19,16 +23,16 @@
         }
         .titles h3 {
             font-weight: bold;
-            margin-left: 20px;
+            margin-left: var(--marginTitle);
         }
         .titles h4 {
-            margin-left: 20px;
+            margin-left: var(--marginSubTitle);
         }
         .titles div {
-            margin-left: 40px;
+            margin-left: var(--marginSubTitle);
         }
         .titles textarea {
-            margin-left: 40px;
+            margin-left: var(--marginSubTitle);
         }
 
         .footer-license {
